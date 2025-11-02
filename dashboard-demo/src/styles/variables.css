@@ -1,0 +1,7 @@
+/* 主题变量：基础组件统一依赖 */
+:root {
+  --light-bg: #fff;
+  --light-border: #ddd;
+  --dark-bg: #222;
+  --dark-border: #666;
+}
